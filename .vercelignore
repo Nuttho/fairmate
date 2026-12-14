@@ -1,0 +1,9 @@
+node_modules
+.next
+.next-production
+.data
+.env*
+tests
+scripts
+*.tsbuildinfo
+probe.txt
